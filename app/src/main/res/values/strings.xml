@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Voli Milan Bergamo Airport</string>
+    <string name="app_description">Voli Milan Bergamo Airport è una app sviluppata da Daniel Vedovato.\n\nLa app mostra le informazioni sui voli in partenza ed in arrivo comprensive di orario schedulato, stimato, eventuale ritardo, stato del volo e numero del volo.</string>
+    <string name="privacy_policy">Informativa sulla privacy</string>
+    <string name="privacy_policy_url" translatable="false">https://www.danielvedovato.it/privacy-policy-voli-milan-bergamo-airport/</string>
+</resources>
